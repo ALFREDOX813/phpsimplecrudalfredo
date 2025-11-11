@@ -1,0 +1,23 @@
+/* Taruh CSS Custom Disini */
+.bg-body-secondary {
+    background-color: rgb(207, 243, 234)!important;
+}
+.nav-link {
+    color: rgb(1, 15, 24)!important;
+}
+.nav-header {
+    color: rgb(12, 12, 12)!important;
+}
+.sidebar-brand {
+    background-color: bisque!important;
+}
+.sidebar-brand .brand-text{
+     font-family: "Sixtyfour", sans-serif;
+    color:black;
+    font-size: 40px;
+}
+.nav-link:hover {
+    background-color:  bisque!important;
+    color: var(--color-white);
+    transform: translateX(4px);
+}
